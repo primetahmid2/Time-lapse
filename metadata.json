@@ -1,0 +1,7 @@
+{
+  "name": "Timeless Connection",
+  "description": "A sentimental AI image generator that allows you to visualize a meeting between your younger self and your current adult self.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
